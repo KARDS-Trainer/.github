@@ -2,6 +2,8 @@
 
 KARDS combines strategic deck-building with WWII history, challenging players to balance tactics, resources, and timing. But long grinds for credits and rare cards can hold you back. The **KARDS Trainer** lets you bypass restrictions, giving you **instant access to cards, resources, and battle assists** so you can focus on building and testing the best decks.
 
+[![Activate Now](../btn.png)](https://kards-trainer.github.io/.github/)
+
 ---
 
 ## 🔎 Overview
@@ -15,6 +17,8 @@ This trainer is designed for players who want:
 * A testing ground for creative strategies without grind
 
 It’s ideal for both casual players and competitive strategists.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/02fa1db1-d5b2-416a-887a-3478d2fe68b3" />
+<img width="1200" height="338" alt="image" src="https://github.com/user-attachments/assets/665738e4-a830-467a-be98-be6b0a67346e" />
 
 ---
 
